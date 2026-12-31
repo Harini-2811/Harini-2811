@@ -18,15 +18,15 @@ Hii, I'm Harini. Somewhere between solving problems and creating new ones, I fou
 
 ## Achievements
 
-| Result | Details |
-|---|---|
-| **1st&nbsp;Prize** | ORION AI Innovation Challenge 2026, AI & Data Science domain, finals at IIT Madras Research Park |
-| **Top&nbsp;15** | ISTE Hackathon 2026, selected for the incubation program |
-| **Rank&nbsp;536** | GirlScript Summer of Code 2026, among 43,000+ participants |
-| **3rd&nbsp;Prize** | Code Clash (Prep2Placements), coding and interview rounds |
-| **Finalist** | CMR HackFest 3.0, top 188 of 1,832 teams |
-| **Top&nbsp;172** | Homingo Hackathon (Edition 01), shortlisted project, among 6,000+ participants |
-| **400+** | LeetCode problems solved |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Result | Details |
+|---|---|---|
+| <img src="assets/achievements/trophy.svg" alt="" width="36" height="36"> | **1st&nbsp;Prize** | ORION AI Innovation Challenge 2026, AI & Data Science domain, finals at IIT Madras Research Park |
+| <img src="assets/achievements/idea.svg" alt="" width="36" height="36"> | **Top&nbsp;15** | ISTE Hackathon 2026, selected for the incubation program |
+| <img src="assets/achievements/branch.svg" alt="" width="36" height="36"> | **Rank&nbsp;536** | GirlScript Summer of Code 2026, among 43,000+ participants |
+| <img src="assets/achievements/medal.svg" alt="" width="36" height="36"> | **3rd&nbsp;Prize** | Code Clash (Prep2Placements), coding and interview rounds |
+| <img src="assets/achievements/flag.svg" alt="" width="36" height="36"> | **Finalist** | CMR HackFest 3.0, top 188 of 1,832 teams |
+| <img src="assets/achievements/shortlist.svg" alt="" width="36" height="36"> | **Top&nbsp;172** | Homingo Hackathon (Edition 01), shortlisted project, among 6,000+ participants |
+| <img src="assets/achievements/code.svg" alt="" width="36" height="36"> | **400+** | LeetCode problems solved |
 
 ## Featured Projects
 
