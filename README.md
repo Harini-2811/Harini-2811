@@ -59,13 +59,6 @@ Forecasts next-day water demand and shows alerts and recommendations on a dashbo
 | **Database and Tools** | <img src="assets/chips/mysql.svg" alt="MySQL" height="28"> <img src="assets/chips/git.svg" alt="Git" height="28"> <img src="assets/chips/github.svg" alt="GitHub" height="28"> |
 | **Exploring** | <img src="assets/chips/ai-and-machine-learning.svg" alt="AI and Machine Learning" height="28"> |
 
-## Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harini-2811/Harini-2811/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Harini-2811/Harini-2811/output/snake-light.svg" alt="Animated contribution graph" width="100%">
-</picture>
-
 ## Let's Connect
 
 Open to full-stack internships and collaborations.
