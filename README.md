@@ -12,7 +12,7 @@
 
 ## About Me
 
-Hi, I'm Harini. Somewhere between solving problems and creating new ones, I found my favourite thing to do: **build**. I build full-stack applications, and I'm exploring AI. I do some of my best work against a hackathon clock.
+Hii, I'm Harini. Somewhere between solving problems and creating new ones, I found my favourite thing to do: **build**. I build full-stack applications, and I'm exploring AI. I do some of my best work against a hackathon clock.
 
 **Open to full-stack opportunities.**
 
