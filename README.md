@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://harini-portfolio-mauve.vercel.app/Harini_V_Resume.pdf"><img src="assets/resume.svg" alt="Resume" height="36"></a>
   <a href="https://harini-portfolio-mauve.vercel.app/"><img src="assets/portfolio.svg" alt="Portfolio" height="36"></a>
   <a href="https://www.linkedin.com/in/harini-vettrivel"><img src="assets/linkedin.svg" alt="LinkedIn" height="36"></a>
   <a href="https://leetcode.com/u/Harini_Vettrivel/"><img src="assets/leetcode.svg" alt="LeetCode" height="36"></a>
@@ -52,12 +53,12 @@ Forecasts next-day water demand and shows alerts and recommendations on a dashbo
 
 | Area | Skills |
 |---|---|
-| **Languages** | <img src="assets/chips/java.svg" alt="Java" height="28"> <img src="assets/chips/python.svg" alt="Python" height="28"> <img src="assets/chips/cpp.svg" alt="C++" height="28"> <img src="assets/chips/c.svg" alt="C" height="28"> <img src="assets/chips/javascript.svg" alt="JavaScript" height="28"> |
-| **Frontend** | <img src="assets/chips/react.svg" alt="React" height="28"> <img src="assets/chips/html.svg" alt="HTML" height="28"> <img src="assets/chips/css.svg" alt="CSS" height="28"> |
-| **Backend** | <img src="assets/chips/nodejs.svg" alt="Node.js" height="28"> <img src="assets/chips/expressjs.svg" alt="Express.js" height="28"> <img src="assets/chips/rest-apis.svg" alt="REST APIs" height="28"> |
-| **Data and Visualization** | <img src="assets/chips/numpy.svg" alt="NumPy" height="28"> <img src="assets/chips/pandas.svg" alt="Pandas" height="28"> <img src="assets/chips/matplotlib.svg" alt="Matplotlib" height="28"> <img src="assets/chips/seaborn.svg" alt="Seaborn" height="28"> |
-| **Database and Tools** | <img src="assets/chips/mysql.svg" alt="MySQL" height="28"> <img src="assets/chips/git.svg" alt="Git" height="28"> <img src="assets/chips/github.svg" alt="GitHub" height="28"> |
-| **Exploring** | <img src="assets/chips/ai-and-machine-learning.svg" alt="AI and Machine Learning" height="28"> |
+| **Languages** | <img src="assets/chips/java.svg" alt="Java" height="36"> <img src="assets/chips/python.svg" alt="Python" height="36"> <img src="assets/chips/cpp.svg" alt="C++" height="36"> <img src="assets/chips/c.svg" alt="C" height="36"> <img src="assets/chips/javascript.svg" alt="JavaScript" height="36"> |
+| **Frontend** | <img src="assets/chips/react.svg" alt="React" height="36"> <img src="assets/chips/html.svg" alt="HTML" height="36"> <img src="assets/chips/css.svg" alt="CSS" height="36"> |
+| **Backend** | <img src="assets/chips/nodejs.svg" alt="Node.js" height="36"> <img src="assets/chips/expressjs.svg" alt="Express.js" height="36"> <img src="assets/chips/rest-apis.svg" alt="REST APIs" height="36"> |
+| **Data and Visualization** | <img src="assets/chips/numpy.svg" alt="NumPy" height="36"> <img src="assets/chips/pandas.svg" alt="Pandas" height="36"> <img src="assets/chips/matplotlib.svg" alt="Matplotlib" height="36"> <img src="assets/chips/seaborn.svg" alt="Seaborn" height="36"> |
+| **Database and Tools** | <img src="assets/chips/mysql.svg" alt="MySQL" height="36"> <img src="assets/chips/git.svg" alt="Git" height="36"> <img src="assets/chips/github.svg" alt="GitHub" height="36"> |
+| **Exploring** | <img src="assets/chips/ai-and-machine-learning.svg" alt="AI and Machine Learning" height="36"> |
 
 ## Let's Connect
 
