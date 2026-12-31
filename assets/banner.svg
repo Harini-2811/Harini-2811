@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 280" role="img" aria-labelledby="t d">
+<title id="t">Harini V</title><desc id="d">Full Stack Builder, Exploring AI. Turning ideas into working products.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c0d0f"/><stop offset=".55" stop-color="#15181c"/><stop offset="1" stop-color="#2f363f"/></linearGradient>
+<radialGradient id="gl"><stop offset="0" stop-color="#7a6757" stop-opacity=".95"/><stop offset="1" stop-color="#7a6757" stop-opacity="0"/></radialGradient>
+<linearGradient id="fd" x1="0" x2="1"><stop offset=".5" stop-color="#000"/><stop offset=".78" stop-color="#fff"/></linearGradient>
+<mask id="m"><rect width="840" height="280" fill="url(#fd)"/></mask>
+<pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#c3cccf" stroke-opacity=".07"/></pattern>
+<clipPath id="c"><rect width="840" height="280" rx="14"/></clipPath>
+</defs>
+<style>
+.t{fill:none;stroke:#c3cccf;stroke-opacity:.22;stroke-width:1.4}
+.p{fill:none;stroke:#e8b48a;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:7 93;animation:run 8s linear infinite}
+.n{fill:#15181c;stroke:#e8b48a;stroke-width:1.6;animation:bl 5s ease-in-out infinite}
+.gl{animation:dr 14s ease-in-out infinite alternate}
+.a{animation:up .8s ease-out both}.b{animation-delay:.25s}.d{animation-delay:.5s}
+.r{transform-origin:48px 0;animation:gr 1s .35s ease-out both}
+@keyframes run{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+@keyframes bl{50%{fill:#e8b48a}}
+@keyframes dr{to{transform:translate(-90px,30px)}}
+@keyframes up{from{opacity:0;transform:translateY(10px)}}
+@keyframes gr{from{transform:scaleX(0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#c)"><rect width="840" height="280" fill="url(#bg)"/>
+<ellipse class="gl" cx="730" cy="120" rx="330" ry="210" fill="url(#gl)"/>
+<rect width="840" height="280" fill="url(#g)"/>
+<g mask="url(#m)"><path d="M520 52H610L640 82H730L752 60H840" class="t"/><path d="M560 112H650L676 138H770L800 108H840" class="t"/><path d="M500 172H600L632 204H720L744 180H840" class="t"/><path d="M540 236H640L664 212H760L784 236H840" class="t"/><path d="M690 0V40L716 66V150L690 176V280" class="t"/><path d="M520 52H610L640 82H730L752 60H840" pathLength="100" class="p" style="animation-delay:0.0s;animation-duration:7s"/><path d="M560 112H650L676 138H770L800 108H840" pathLength="100" class="p" style="animation-delay:-1.7s;animation-duration:8s"/><path d="M500 172H600L632 204H720L744 180H840" pathLength="100" class="p" style="animation-delay:-3.4s;animation-duration:9s"/><path d="M540 236H640L664 212H760L784 236H840" pathLength="100" class="p" style="animation-delay:-5.1s;animation-duration:10s"/><path d="M690 0V40L716 66V150L690 176V280" pathLength="100" class="p" style="animation-delay:-6.8s;animation-duration:11s"/><circle cx="610" cy="52" r="3.5" class="n" style="animation-delay:0.0s"/><circle cx="730" cy="82" r="3.5" class="n" style="animation-delay:-0.5s"/><circle cx="650" cy="112" r="3.5" class="n" style="animation-delay:-1.0s"/><circle cx="770" cy="138" r="3.5" class="n" style="animation-delay:-1.5s"/><circle cx="600" cy="172" r="3.5" class="n" style="animation-delay:-2.0s"/><circle cx="720" cy="204" r="3.5" class="n" style="animation-delay:-2.5s"/><circle cx="640" cy="236" r="3.5" class="n" style="animation-delay:-3.0s"/><circle cx="760" cy="212" r="3.5" class="n" style="animation-delay:-3.5s"/><circle cx="716" cy="66" r="3.5" class="n" style="animation-delay:-4.0s"/><circle cx="690" cy="176" r="3.5" class="n" style="animation-delay:-4.5s"/></g>
+<g class="a"><text x="46" y="128" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="78" font-weight="800" letter-spacing="1" fill="#f1e2cc">HARINI V</text></g>
+<rect class="r" x="48" y="150" width="64" height="4" rx="2" fill="#e8b48a"/>
+<g class="a b"><text x="48" y="192" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="26" font-weight="600" fill="#fff">Full Stack Builder <tspan fill="#e8b48a">|</tspan> Exploring AI</text></g>
+<g class="a d"><text x="48" y="228" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" font-size="20" fill="#c3cccf">Turning ideas into working products.</text></g>
+</g><rect x=".5" y=".5" width="839" height="279" rx="14" fill="none" stroke="#7a6757"/></svg>
