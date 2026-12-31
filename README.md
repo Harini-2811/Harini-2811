@@ -25,6 +25,7 @@ Hii, I'm Harini. Somewhere between solving problems and creating new ones, I fou
 | **Rank&nbsp;536** | GirlScript Summer of Code 2026, among 43,000+ participants |
 | **3rd&nbsp;Prize** | Code Clash (Prep2Placements), coding and interview rounds |
 | **Finalist** | CMR HackFest 3.0, top 188 of 1,832 teams |
+| **Top&nbsp;172** | Homingo Hackathon (Edition 01), shortlisted project, among 6,000+ participants |
 | **400+** | LeetCode problems solved |
 
 ## Featured Projects
